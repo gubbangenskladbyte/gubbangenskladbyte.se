@@ -24,8 +24,6 @@ i18n:
 collections:
   - name: "startsida"
     label: "Startsida"
-    editor:
-      preview: false
     files:
       - name: "startsida"
         label: "Startsida"
@@ -50,12 +48,12 @@ collections:
             fields:
               - { label: "Bild", name: "src", widget: "image" }
               - { label: "Bildtext", name: "bildtext", widget: "string", required: false }
+              - { label: "Storlek", name: "storlek", widget: "select", options: ["liten", "medium", "mellanstor", "stor"], default: "medium", required: false, hint: "Gäller inte bannerbilden (gubbis1.jpg), som alltid visas i full bredd." }
+              - { label: "Position", name: "position", widget: "select", options: ["vänster", "center", "höger"], default: "center", required: false, hint: "Gäller inte bannerbilden (gubbis1.jpg)." }
           - { label: "Innehåll", name: "body", widget: "markdown", i18n: false }
 
   - name: "sidor"
     label: "Sidor"
-    editor:
-      preview: false
     files:
       - name: "sa-har-funkar-det-att-salja"
         label: "Så här funkar det att sälja"
@@ -98,6 +96,12 @@ collections:
       - name: "om-oss"
         label: "Om oss"
         file: "content/om-oss/index.md"
+        media_folder: ""
+        public_folder: ""
+        fields: *sidfalt
+      - name: "bokningsinfo"
+        label: "Bokningsinfo"
+        file: "content/bokningsinfo/index.md"
         media_folder: ""
         public_folder: ""
         fields: *sidfalt

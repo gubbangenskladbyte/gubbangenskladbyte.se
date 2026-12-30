@@ -1,0 +1,26 @@
+Copyright (c) 2025-2026 Gubbängens Barnklädesbyte. Alla rättigheter förbehållna.
+
+Detta repo innehåller källkoden och innehållet för webbplatsen
+gubbangenskladbyte.se. Ingen licens ges att använda, kopiera, ändra eller
+sprida någon del av det — vare sig kod, design, texter, fotografier,
+logotyper eller andra bilder — utan skriftligt tillstånd från
+Gubbängens Barnklädesbyte.
+
+Att repot är publikt på GitHub, eller att innehållet visas på
+gubbangenskladbyte.se, ger ingen rätt att återanvända det.
+
+Vissa fotografier och bilder kan ha andra upphovspersoner än föreningen;
+deras rättigheter påverkas inte av denna fil.
+
+Komponenter från tredje part behåller sina egna licenser. Sveltia CMS
+(https://github.com/sveltia/sveltia-cms, MIT-licens) används för
+redigeringsgränssnittet under /admin/ men ingår inte i repot — det
+laddas externt från unpkg.com.
+
+Kontakt: gubbangenskladbyte@gmail.com
+
+---
+
+English: Copyright (c) 2025-2026 Gubbängens Barnklädesbyte. All rights
+reserved. No license is granted to use, copy, modify or distribute any
+part of this repository without written permission.
